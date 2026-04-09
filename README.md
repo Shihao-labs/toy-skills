@@ -4,12 +4,11 @@
 
 ## 当前收录
 
-- `dadao-perspective`
+当前暂无公开 skill。
 
 ## 结构
 
-- `dadao-perspective/`：可直接安装的 skill 目录
-- `dadao-perspective/references/`：调研与提炼材料
+后续如恢复公开 skill，会在这里列出目录与说明。
 
 ## 安装
 
